@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netguard-audit"
+version = "1.0.0"
+description = "Zero-dependency defensive CLI for auditing TLS posture, HTTP security headers, and accidental sensitive file exposure."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Amirhossein Shirmohammadi", email = "amirmw4.boom@gmail.com"}]
+
+[project.scripts]
+netguard-audit = "netguard_audit.cli:main"
